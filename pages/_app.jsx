@@ -7,8 +7,7 @@ import {
 	LocalBusinessJsonLd,
 	SocialProfileJsonLd
 } from 'next-seo'
-import VKPixel from '../libs/VKPixel'
-import YandexMetrika from '../libs/YandexMetrika'
+import Pixels from '../libs/Pixels'
 
 import '../styles/index.scss'
 
@@ -64,9 +63,13 @@ export default function App({ Component, pageProps }) {
 			<Head>
 				<meta name="viewport" content={viewport} />
 			</Head>
-			<VKPixel />
-			<YandexMetrika />
 			<DefaultSeo {...SEO} />
+			<Pixels
+				ids={{
+					vk: process.env.NEXT_PUBLIC_VK_PIXEL,
+					yandex: process.env.NEXT_PUBLIC_YANDEX_METRIKA
+				}}
+			/>
 			<LogoJsonLd
 				logo="https://avtolife.club/img/logo.svg"
 				url="https://avtolife.club/"

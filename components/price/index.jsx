@@ -1,7 +1,6 @@
 import React, { useState, useCallback, useEffect } from 'react'
 import { useTransition, animated } from 'react-spring'
-
-import Modal from '../../forms/call'
+import Modal from '../forms/call'
 
 import css from './index.module.scss'
 

@@ -1,21 +1,21 @@
 import { NextSeo } from 'next-seo'
 import Link from 'next/link'
 
-import Modal from '../../forms/call'
+import Modal from '../../components/forms/call'
 
-import Header from '../../tags/header'
-import Footer from '../../tags/footer'
+import Header from '../../fragments/header'
+import Footer from '../../fragments/footer'
 
-import Head from '../../tags/head'
-import Edge from '../../tags/edge'
-import Steps from '../../tags/steps'
-import About from '../../tags/about'
-import Price from '../../tags/price'
-import Profit from '../../tags/profit'
-import Insta from '../../tags/insta'
-import Result from '../../tags/result'
-import Team from '../../tags/team'
-import Map from '../../tags/map'
+import Head from '../../components/head'
+import Edge from '../../components/edge'
+import Steps from '../../components/steps'
+import About from '../../components/about'
+import Price from '../../components/price'
+import Profit from '../../components/profit'
+import Insta from '../../components/insta'
+import Result from '../../components/result'
+import Team from '../../components/team'
+import Map from '../../components/map'
 
 const SEO = {
 	title: 'Тонировка авто в Омске по ГОСТу',

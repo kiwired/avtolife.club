@@ -2,9 +2,8 @@ import axios from 'axios'
 import React, { useState, useEffect, useCallback, useRef, forwardRef } from 'react'
 import { useTransition, useSpring, useChain, animated, config } from 'react-spring'
 
-
-import Button from '../../tags/button'
-import { Input } from '../../tags/form'
+import Button from '../../button'
+import { Input } from '../../form'
 
 import css from './index.module.scss'
 

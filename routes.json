@@ -1,26 +1,24 @@
 [
 	{
-		"href": "/services/polishing",
-		"thumb": "/img/thumbs/polishing.png",
-		"title": "Полировка"
-	},
-	{
-		"href": "/services/cleaning",
-		"thumb": "/img/thumbs/cleaning.png",
-		"title": "Химчистка"
-	},
-	{
-		"href": "/",
-		"thumb": "/img/thumbs/protection.png",
-		"title": "Защита",
+		"href": "#",
+		"thumb": "/img/thumbs/wash-5144823.jpg",
+		"title": "Детейлинг",
 		"childs": [
 			{
-				"href": "/services/protection",
-				"title": "Бронирование"
+				"href": "/services/polishing",
+				"title": "Полировка"
 			},
 			{
-				"href": "/services/alarm",
-				"title": "Уст.сигнализации"
+				"href": "/services/polishing",
+				"title": "Защитные составы"
+			},
+			{
+				"href": "/services/#",
+				"title": "Защитные составы"
+			},
+			{
+				"href": "/services/cleaning",
+				"title": "Химчистка"
 			},
 			{
 				"href": "/services/carwash",
@@ -29,44 +27,92 @@
 		]
 	},
 	{
-		"href": "/",
-		"thumb": "/img/thumbs/tinting.png",
-		"title": "Тонировка",
+		"href": "#",
+		"thumb": "/img/thumbs/tinting.jpg",
+		"title": "Стайлинг",
 		"childs": [
 			{
-				"href": "/services/tinting-auto",
-				"title": "Автоматическая"
-			},
-			{
-				"href": "/services/tinting-electrochromic",
-				"title": "Электрохромная"
-			},
-			{
-				"href": "/services/tinting-removable",
-				"title": "Съемная"
-			},
-			{
-				"href": "/services/tinting-athermal",
-				"title": "Атермальная"
-			},
-			{
 				"href": "/services/tinting-gost",
-				"title": "по ГОСТу"
+				"title": "Тонировка стекол"
 			},
 			{
-				"href": "/services/tinting-light",
-				"title": "Тонировка фар"
+				"href": "/services/#",
+				"title": "Оклейка винилом"
+			},
+			{
+				"href": "/services/protection",
+				"title": "Бронирование"
+			},
+			{
+				"href": "/services/#",
+				"title": "Анихром"
+			},
+			{
+				"href": "/services/soundproofing",
+				"title": "Шумоизоляция"
 			}
 		]
 	},
 	{
-		"href": "/services/soundproofing",
-		"thumb": "/img/thumbs/soundproofing.png",
-		"title": "Шумоизоляция"
+		"href": "#",
+		"thumb": "/img/thumbs/sam-UQRn9ui.jpg",
+		"title": "Тюнинг",
+		"childs": [
+			{
+				"href": "/services/tinting-auto",
+				"title": "Автоматическая тонировка"
+			},
+			{
+				"href": "/services/#",
+				"title": "Доводчики дверей"
+			},
+			{
+				"href": "/services/alarm",
+				"title": "Сигнализации"
+			},
+			{
+				"href": "/services/#",
+				"title": "Уст. обвесов / спойлеров"
+			},
+			{
+				"href": "/services/#",
+				"title": "Уст. подсветок салона/кузова"
+			},
+			{
+				"hide": true,
+				"href": "/services/tinting-electrochromic",
+				"title": "Электрохромная"
+			},
+			{
+				"hide": true,
+				"href": "/services/tinting-removable",
+				"title": "Съемная"
+			},
+			{
+				"hide": true,
+				"href": "/services/tinting-athermal",
+				"title": "Атермальная"
+			},
+			{
+				"hide": true,
+				"href": "/services/tinting-light",
+				"title": "Тонировка фар"
+			},
+			{
+				"hide": true,
+				"href": "/services/learning",
+				"title": "Обучение"
+			}
+		]
 	},
 	{
-		"href": "/services/carwash",
-		"thumb": "/img/thumbs/carwash.png",
-		"title": "Детейлинг мойка"
+		"href": "/about-us",
+		"thumb": "/img/thumbs/soundproofing.jpg",
+		"title": "О нас"
+	},
+	{
+		"href": "/projects",
+		"thumb": "/img/thumbs/learning.jpg",
+		"title": "Работы"
 	}
 ]

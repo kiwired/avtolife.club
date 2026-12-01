@@ -2,7 +2,7 @@ import React, { useState, useEffect, useLayoutEffect, useCallback, useRef, forwa
 import { useTransition, useSpring, useChain, animated, config } from 'react-spring'
 import Link from 'next/link'
 
-import Modal from '../../forms/call'
+import Modal from '../../components/forms/call'
 import Nav from './Nav'
 import Address from './Address'
 
@@ -40,14 +40,9 @@ export default function Header() {
 
 	useEffect(() => {
 		onResize()
-		// window.addEventListener('load', onResize)
 		window.addEventListener('resize', onResize)
-		// window.addEventListener('scroll', onResize)
-
 		return () => {
-			// window.removeEventListener('load', onResize)
 			window.removeEventListener('resize', onResize)
-			// window.removeEventListener('scroll', onResize)
 		}
 	})
 
@@ -55,15 +50,11 @@ export default function Header() {
 		<header className={css.container}>
 			<div className={css.inner}>
 
-				<Link href="/">
-					<a className={css.logo}>
-						<img src="/img/logo.svg" alt="avto life - styling and detailing" />
-					</a>
+				<Link href="/" className={css.logo}>
+					<img src="/img/logo.svg" alt="avto life - styling and detailing" />
 				</Link>
 
-				<Link href="/">
-					<a className={css.home} />
-				</Link>
+				<Link href="/" className={css.home} />
 
 				<span className={`${css.toggle} ${open && css.active}`} onClick={onToggle}>
 					<span />
