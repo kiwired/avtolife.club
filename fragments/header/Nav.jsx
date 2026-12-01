@@ -13,9 +13,7 @@ export default function Nav() {
 				const el = (v, k) => {
 					return (
 						<Link key={k} href={v.href}>
-							<a>
-								{v.title}
-							</a>
+							{v.title}
 						</Link>
 					)
 				}

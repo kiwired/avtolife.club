@@ -1,21 +1,19 @@
 import { NextSeo, BreadcrumbJsonLd } from 'next-seo'
 import Link from 'next/link'
 
-import Modal from '../../forms/call'
+import Header from '../../fragments/header'
+import Footer from '../../fragments/footer'
 
-import Header from '../../tags/header'
-import Footer from '../../tags/footer'
-
-import Head from '../../tags/head'
-import Edge from '../../tags/edge'
-import Steps from '../../tags/steps'
-import About from '../../tags/about'
-import Price from '../../tags/price'
-import Profit from '../../tags/profit'
-import Insta from '../../tags/insta'
-import Result from '../../tags/result'
-import Team from '../../tags/team'
-import Map from '../../tags/map'
+import Head from '../../components/head'
+import Edge from '../../components/edge'
+import Steps from '../../components/steps'
+import About from '../../components/about'
+import Price from '../../components/price'
+import Profit from '../../components/profit'
+import Insta from '../../components/insta'
+import Result from '../../components/result'
+import Team from '../../components/team'
+import Map from '../../components/map'
 
 const SEO = {
 	title: 'Детейлинг полировка авто в Омске',
@@ -200,7 +198,7 @@ export default function Index() {
 			<Result title="Результат Детейлинг полировки" thumb="/img/results/polishing.jpg">
 				<p>Затвердевший полировальный состав обладает водоотталкивающими свойствами и препятствует оседанию пыли на кузове. Лакокрасочное покрытие гораздо лучше противостоит воздействию реагентов, используемых дорожными службами в зимний период.</p>
 				<p>Отполированный в детейлинг центре кузов значительно лучше очищается на обычных мойках. Он менее подвержен царапинам за счет повышения твёрдости. Достичь таких результатов самостоятельно в условиях гаража невозможно.</p>
-				<p>Практика показывает, что комплекс мероприятий выполненных в детейлинг центре, таких как мойка, полировка и <Link href='/services/cleaning'><a>химчистка</a></Link> позволяют увеличить рыночную стоимость автомобиля на 15-20%. И это не удивительно — если автомобиль выглядит как сошедший с конвейера, желающих приобрести его значительно больше.</p>
+				<p>Практика показывает, что комплекс мероприятий выполненных в детейлинг центре, таких как мойка, полировка и <Link href='/services/cleaning'>химчистка</Link> позволяют увеличить рыночную стоимость автомобиля на 15-20%. И это не удивительно — если автомобиль выглядит как сошедший с конвейера, желающих приобрести его значительно больше.</p>
 			</Result>
 
 			<Team />

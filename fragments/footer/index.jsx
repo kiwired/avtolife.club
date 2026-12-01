@@ -1,6 +1,5 @@
 import React from 'react'
-
-import Modal from '../../forms/call'
+import Modal from '../../components/forms/call'
 
 import css from './index.module.scss'
 

@@ -1,21 +1,21 @@
 import { NextSeo } from 'next-seo'
 import Link from 'next/link'
 
-import Modal from '../../forms/call'
+import Modal from '../../components/forms/call'
 
-import Header from '../../tags/header'
-import Footer from '../../tags/footer'
+import Header from '../../fragments/header'
+import Footer from '../../fragments/footer'
 
-import Head from '../../tags/head'
-import Edge from '../../tags/edge'
-import Steps from '../../tags/steps'
-import About from '../../tags/about'
-import Price from '../../tags/price'
-import Profit from '../../tags/profit'
-import Insta from '../../tags/insta'
-import Result from '../../tags/result'
-import Team from '../../tags/team'
-import Map from '../../tags/map'
+import Head from '../../components/head'
+import Edge from '../../components/edge'
+import Steps from '../../components/steps'
+import About from '../../components/about'
+import Price from '../../components/price'
+import Profit from '../../components/profit'
+import Insta from '../../components/insta'
+import Result from '../../components/result'
+import Team from '../../components/team'
+import Map from '../../components/map'
 
 const SEO = {
 	title: 'Обучение установке автоматической тонировки в Омске',
@@ -40,12 +40,12 @@ export default () => {
 			/>
 
 			<Result>
-				<p>Компания «<Link href="/"><a>AvtoLife</a></Link>» проводит курсы по обучению тонировке стекол автомобилей — «Обучение тонированию». Курс доступен для всех, не требует специальной подготовки и глубоких теоретических знаний.  Курс рассчитан на две недели, по истечению которых вы научитесь самостоятельно тонировать стекла всего автомобиля и получите квалификацию профессионального тонировщика авто.</p>
+				<p>Компания «<Link href="/">AvtoLife</Link>» проводит курсы по обучению тонировке стекол автомобилей — «Обучение тонированию». Курс доступен для всех, не требует специальной подготовки и глубоких теоретических знаний.  Курс рассчитан на две недели, по истечению которых вы научитесь самостоятельно тонировать стекла всего автомобиля и получите квалификацию профессионального тонировщика авто.</p>
 			</Result>
 
 			<Result title="Основной курс" thumb="/img/results/polishing.jpg">
 				<p>Обучение тонированию стекол автомобиля осуществляется как теоретически, так и практически. С начала обучения тонировке стекол автомобиля вы тренируетесь на учебном авто. Потом при освоении базовых навыков и под присмотром мастера вы переходите на тонирование клиентских автомобилей. На время курса выдаётся инструмент и плёнка для тонирования стекол автомобилей. Цены на бучение минимальны.</p>
-				<p>После прохождения курса — «Обучение тонированию», при свободных вакантных местах в компании «<Link href="/"><a>AvtoLife</a></Link>» и при стремлении к качественному тонированию автомобилей, (что является самым важным приоритетом нашей компании), мы сможем рассмотреть сотрудничество по тонировке авто.</p>
+				<p>После прохождения курса — «Обучение тонированию», при свободных вакантных местах в компании «<Link href="/">AvtoLife</Link>» и при стремлении к качественному тонированию автомобилей, (что является самым важным приоритетом нашей компании), мы сможем рассмотреть сотрудничество по тонировке авто.</p>
 			</Result>
 
 			<Result title="Экспресс курс" thumb="/img/results/learning.jpg">
@@ -55,7 +55,7 @@ export default () => {
 			</Result>
 
 			<Result>
-				<p>Компания «<Link href="/"><a>AvtoLife</a></Link>» — Мы создаём комфорт для вас и вашей семьи!</p>
+				<p>Компания «<Link href="/">AvtoLife</Link>» — Мы создаём комфорт для вас и вашей семьи!</p>
 			</Result>
 
 			{/* <Team /> */}

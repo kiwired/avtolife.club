@@ -1,11 +1,8 @@
-import React, { useState, useRef } from 'react'
+import React, { useState, useCallback, useRef } from 'react'
 import Link from 'next/link'
 import Visibility from 'react-visibility-sensor'
 
-import Modal from '../../forms/call'
-
 import css from './index.module.scss'
-import { useCallback } from 'react'
 
 const apiKey = process.env.NEXT_PUBLIC_GOOGLE_API
 
@@ -99,10 +96,8 @@ export default function Map() {
 
 					<div className={css.card}>
 
-						<Link href='/'>
-							<a className={css.logo}>
-								<img src='/img/logo-gray.svg' alt='avto life - styling and detailing' />
-							</a>
+						<Link href='/' className={css.logo}>
+							<img src='/img/logo-gray.svg' alt='avto life - styling and detailing' />
 						</Link>
 
 						<div className={css.address}>

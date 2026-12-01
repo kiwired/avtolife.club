@@ -5,31 +5,41 @@ import css from './index.module.scss'
 export default function Team() {
 
 	const list = [
-		// {
-		// 	picture: '/img/team/01.jpg',
-		// 	name: 'Антон',
-		// 	position: 'Директор'
-		// },
 		{
-			picture: '/img/team/04.jpg',
-			name: 'Яков',
+			picture: '/img/team/anton.jpg',
+			name: 'Антон',
+			position: 'Основатель студии'
+		},
+		{
+			picture: '/img/team/ilya.jpg',
+			name: 'Илья',
+			position: 'Старший детейлер, установщик'
+		},
+		{
+			picture: '/img/team/viktor.jpg',
+			name: 'Виктор',
 			position: 'Специалист по тонировке'
 		},
 		{
-			picture: '/img/team/01.jpg',
-			name: 'Владимир',
-			position: 'Специалист по тонировке'
-		},
-		{
-			picture: '/img/team/02.jpg',
-			name: 'Александр',
+			picture: '/img/team/ivan.jpg',
+			name: 'Иван',
 			position: 'Детейлинг-мастер'
 		},
-		// {
-		// 	// picture: '/img/team/01.jpg',
-		// 	name: 'Сергей',
-		// 	position: 'Специалист по перетяжке салона'
-		// },
+		{
+			picture: '/img/team/anna.jpg',
+			name: 'Анна',
+			position: 'Администратор'
+		},
+		{
+			picture: '/img/team/nukolay.jpg',
+			name: 'Николай',
+			position: 'Установщик доп.оборудования'
+		},
+		{
+			picture: '/img/team/dmitrii.jpg',
+			name: 'Дмитрий',
+			position: 'Автоэлектрик, установщик'
+		},
 	]
 
 	return (

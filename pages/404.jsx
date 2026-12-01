@@ -1,10 +1,10 @@
 import { NextSeo } from 'next-seo'
 
-import Header from '../tags/header'
-import Footer from '../tags/footer'
+import Header from '../fragments/header'
+import Footer from '../fragments/footer'
 
-import Head from '../tags/head'
-import Map from '../tags/map'
+import Head from '../components/head'
+import Map from '../components/map'
 
 const SEO = {
 	title: 'Страница не найдена',
